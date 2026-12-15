@@ -42,7 +42,7 @@ Python 3.12 was used for the research evaluation.
 Install the required dependencies:
 
 ```bash
-pip install torch==2.15.0 numpy pandas scipy scikit-learn matplotlib joblib
+python -m pip install -r research/requirements.txt
 ```
 
 ## Dataset
