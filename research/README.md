@@ -45,23 +45,25 @@ Install the required dependencies:
 python -m pip install -r research/requirements.txt
 ```
 
+
 ## Dataset
 
-Download the Disease Prediction Using Symptoms Dataset
-from Kaggle and save it as:
+The research uses the Disease-Symptom Dataset by
+Dhivyesh R K, available on Kaggle:
+
+[Download the Disease-Symptom Dataset from Kaggle](https://www.kaggle.com/datasets/dhivyeshrk/diseases-and-symptoms-dataset)
+
+Download the CSV file, rename it to patient_cases.csv,
+and place it inside the research folder:
 
 research/patient_cases.csv
 
-The recovered dataset contains:
-
-- 246,945 original records
-- 189,647 unique records after deduplication
-- 377 symptom features
-- 773 disease categories
-
-The original training/test split could not be verified.
-Consequently, the results are exploratory rather than
-independent estimates of generalization performance.
+Dataset characteristics:
+- Original records: 246,945
+- Duplicate records: 57,298
+- Unique records: 189,647
+- Symptom features: 377
+- Disease categories: 773
 
 ## Required Model Files
 
