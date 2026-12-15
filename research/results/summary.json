@@ -1,0 +1,23 @@
+{
+  "original_records": 246945,
+  "unique_records": 189647,
+  "calibration_cases": 2000,
+  "evaluation_cases": 8000,
+  "checkpoint_epoch": 30,
+  "checkpoint_validation_accuracy": 82.7313472185605,
+  "temperature": 0.9234472118021549,
+  "neural_accuracy": 0.828375,
+  "knowledge_accuracy": 0.76075,
+  "error_rate": 0.171625,
+  "both_correct": 5698,
+  "neural_wrong_knowledge_correct": 388,
+  "neural_correct_knowledge_wrong": 929,
+  "both_wrong": 985,
+  "high_confidence_errors": 9,
+  "high_confidence_errors_flagged": 8,
+  "correct_predictions_flagged": 929,
+  "ECE_before": 0.0223540903748944,
+  "ECE_after": 0.023388813638059638,
+  "evaluation_status": "Exploratory; original split unverified",
+  "runtime_seconds": 291.09226155281067
+}
